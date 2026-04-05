@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Contacts App</h1>
+
+    <div id="app">
+        <div class="menu">
+            <h2>COMMAND MENU</h2>
+            <ul>
+                <li><strong>list</strong> &mdash; List all contacts</li>
+                <li><strong>get #</strong> &mdash; Get contact with specified number</li>
+                <li><strong>exit</strong> &mdash; Exit the program</li>
+            </ul>
+        </div>
+
+        <div class="command-bar">
+            <label for="commandInput">Enter a command:</label>
+            <input type="text" id="commandInput" placeholder="e.g. list, get 1, exit">
+            <button onclick="processCommand()">Submit</button>
+            <button class="exit-btn" onclick="exitApp()">Exit</button>
+        </div>
+
+        <p id="message"></p>
+
+        <table id="contactTable" style="display:none;">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                </tr>
+            </thead>
+            <tbody id="contactBody"></tbody>
+        </table>
+    </div>
+
+    <div id="exitMessage" style="display:none;">
+        <p>You have exited the Contacts App. Refresh the page to restart.</p>
+    </div>
+
+    <script src="contacts.js"></script>
+</body>
+</html>
